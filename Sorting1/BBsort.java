@@ -3,11 +3,6 @@ import edu.princeton.cs.algs4.StdIn;
 import edu.princeton.cs.algs4.StdOut;
 import java.util.Arrays;
 
-// StdIn.readInt()
-// StdIn.readString()
-// StdIn.readLine()
-// StdIn.isEmpty()
-
 public class BBsort {
 
     public static void main(String[] args) {
